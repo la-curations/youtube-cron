@@ -1,5 +1,158 @@
 [
   {
+    "ytId": "74ioW0ZErpA",
+    "tmdbId": 50926,
+    "title": "The Great Rupert",
+    "poster_path": "/aJGIPdcB8JddD3gpCTEIN9j6K1O.jpg",
+    "genre_ids": [
+      10751,
+      35
+    ],
+    "year": "1950",
+    "release_date": "1950-03-01",
+    "rating": 5.7,
+    "original_language": "en",
+    "channelName": "THE MOVIE ZONE",
+    "addedAt": "2026-11-25",
+    "id": 2830
+  },
+  {
+    "ytId": "osQg8Uxl21I",
+    "tmdbId": 48669,
+    "title": "Terror Trap",
+    "poster_path": "/gab9aBrD8fxP2NveitSzOEP4rfV.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "year": "2010",
+    "release_date": "2010-09-22",
+    "rating": 4.7,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-25",
+    "id": 2829
+  },
+  {
+    "ytId": "5wk_r_sOSis",
+    "tmdbId": 637879,
+    "title": "A Very Corgi Christmas",
+    "poster_path": "/1SRzWkTWJSTvJppdzob7oJHfAQS.jpg",
+    "genre_ids": [
+      10770,
+      10749
+    ],
+    "year": "2019",
+    "release_date": "2019-11-05",
+    "rating": 6.607,
+    "original_language": "en",
+    "channelName": "FilmRise Movies",
+    "addedAt": "2026-11-25",
+    "id": 2828
+  },
+  {
+    "ytId": "ze30YpQ4FU0",
+    "tmdbId": 447023,
+    "title": "The Wrong Student",
+    "poster_path": "/4iGSaKEVcRJwVVzoOEeNEwcAAle.jpg",
+    "genre_ids": [
+      53,
+      10770
+    ],
+    "year": "2017",
+    "release_date": "2017-03-11",
+    "rating": 4.5,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-11-25",
+    "id": 2827
+  },
+  {
+    "ytId": "rP6TB4ZHsrk",
+    "tmdbId": 1443308,
+    "title": "Central Valley",
+    "poster_path": "/vRaLoDtzli9JmH7zTbXKUnv4xPX.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "2023",
+    "release_date": "2023-04-27",
+    "rating": 6,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-11-25",
+    "id": 2826
+  },
+  {
+    "ytId": "D-a5q9CmSQw",
+    "tmdbId": 919689,
+    "title": "War of the Worlds: Annihilation",
+    "poster_path": "/jkkyb7uayYSKfjYGjLtRL8o0nmK.jpg",
+    "genre_ids": [
+      878,
+      28,
+      10770
+    ],
+    "year": "2021",
+    "release_date": "2021-12-22",
+    "rating": 4.8,
+    "original_language": "en",
+    "channelName": "Disaster Zone Movies",
+    "addedAt": "2026-11-25",
+    "id": 2825
+  },
+  {
+    "ytId": "1GEYId7P9tY",
+    "tmdbId": 1549271,
+    "title": "Flights of Reverie",
+    "poster_path": "/6G9fPsGsEPwIrjRtcZrspU9M1y4.jpg",
+    "genre_ids": [
+      12,
+      9648,
+      18,
+      53
+    ],
+    "year": "2025",
+    "release_date": "2025-09-16",
+    "rating": 8.5,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-11-25",
+    "id": 2824
+  },
+  {
+    "ytId": "NzJSgNrAwYY",
+    "tmdbId": 1631302,
+    "title": "Fantasy Rising",
+    "poster_path": "/ofPSFiFjQuNFW51fapsWnh9zcft.jpg",
+    "genre_ids": [
+      99
+    ],
+    "year": "2026",
+    "release_date": "2026-02-06",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-11-25",
+    "id": 2823
+  },
+  {
+    "ytId": "8lDGm-hC5Aw",
+    "tmdbId": 158684,
+    "title": "Deadly Little Secrets",
+    "poster_path": "/mxHt5GPLxGQuTjaXN1b4BKA6QZL.jpg",
+    "genre_ids": [
+      53
+    ],
+    "year": "2002",
+    "release_date": "2002-01-01",
+    "rating": 3,
+    "original_language": "en",
+    "channelName": "The Cinematics Movies",
+    "addedAt": "2026-11-25",
+    "id": 2822
+  },
+  {
     "ytId": "IYe9AzNjHsc",
     "tmdbId": 858672,
     "title": "I Love Us",
