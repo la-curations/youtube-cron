@@ -1,5 +1,239 @@
 [
   {
+    "ytId": "ngZ5cBfhbh0",
+    "tmdbId": 268321,
+    "title": "Squatters",
+    "poster_path": "/fjImv3SdaOsnx83xz1eOrG6dasg.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "2014",
+    "release_date": "2014-05-14",
+    "rating": 6,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-29",
+    "id": 2855
+  },
+  {
+    "ytId": "jijIpm-jzy8",
+    "tmdbId": 898671,
+    "title": "Stratum Deep",
+    "poster_path": "/3Amm3aJCBJolwqSuxDxMZzPQBCG.jpg",
+    "genre_ids": [],
+    "year": "2020",
+    "release_date": "2020-02-24",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-29",
+    "id": 2854
+  },
+  {
+    "ytId": "5JHrxV2ylNM",
+    "tmdbId": 23111,
+    "title": "Moscow on the Hudson",
+    "poster_path": "/cQtyCH6E2Xg5cqlsykwfdvbhB5y.jpg",
+    "genre_ids": [
+      35,
+      18,
+      10749
+    ],
+    "year": "1984",
+    "release_date": "1984-04-06",
+    "rating": 6.3,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-29",
+    "id": 2853
+  },
+  {
+    "ytId": "RN6C5q0MUAQ",
+    "tmdbId": 850161,
+    "title": "రామారావు On Duty",
+    "poster_path": "/59OeAC7ea4kchFbb35ZNHInTpTR.jpg",
+    "genre_ids": [
+      28,
+      80,
+      18
+    ],
+    "year": "2022",
+    "release_date": "2022-07-29",
+    "rating": 5.5,
+    "original_language": "te",
+    "channelName": "Sony LIV Tamil",
+    "addedAt": "2026-11-29",
+    "id": 2852
+  },
+  {
+    "ytId": "rrT6YisLrew",
+    "tmdbId": 874789,
+    "title": "Priyuraalu",
+    "poster_path": "/63l6KYvFrdKmneKgjiIqbvViycJ.jpg",
+    "genre_ids": [
+      10749,
+      18
+    ],
+    "year": "2021",
+    "release_date": "2021-09-17",
+    "rating": null,
+    "original_language": "te",
+    "channelName": "Sony LIV Tamil",
+    "addedAt": "2026-11-29",
+    "id": 2851
+  },
+  {
+    "ytId": "j3oZOOv4ous",
+    "tmdbId": 1129654,
+    "title": "పరేషాన్‌",
+    "poster_path": "/bpsToKIyooHcdPf8SW1KuXM7Vfo.jpg",
+    "genre_ids": [
+      35
+    ],
+    "year": "2023",
+    "release_date": "2023-06-02",
+    "rating": 5.8,
+    "original_language": "te",
+    "channelName": "Sony LIV Tamil",
+    "addedAt": "2026-11-29",
+    "id": 2850
+  },
+  {
+    "ytId": "qZbf1yDVX8I",
+    "tmdbId": 649520,
+    "title": "My Best Friend's Christmas",
+    "poster_path": "/gIZWYSTpgTIGGnp7ytgqUECxHat.jpg",
+    "genre_ids": [
+      10749,
+      10770
+    ],
+    "year": "2019",
+    "release_date": "2019-12-01",
+    "rating": 5.7,
+    "original_language": "en",
+    "channelName": "FilmRise Movies",
+    "addedAt": "2026-11-29",
+    "id": 2849
+  },
+  {
+    "ytId": "NSH4sRJvQII",
+    "tmdbId": 1536236,
+    "title": "Last Shot",
+    "poster_path": "/iBmfiHfNzIR7szmbSwYaB5z2Lnv.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "2026",
+    "release_date": "2026-04-11",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-11-29",
+    "id": 2848
+  },
+  {
+    "ytId": "xFV4uAQ-6rQ",
+    "tmdbId": 987919,
+    "title": "A Christmas Mystery",
+    "poster_path": "/7ROhQeFIRCDadpIe4C7fVi5mV1Q.jpg",
+    "genre_ids": [
+      10751,
+      35,
+      18,
+      9648
+    ],
+    "year": "2022",
+    "release_date": "2022-11-24",
+    "rating": 6.321,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-11-29",
+    "id": 2847
+  },
+  {
+    "ytId": "z6_1lg_52Yk",
+    "tmdbId": 1606589,
+    "title": "The Crossfire",
+    "poster_path": null,
+    "genre_ids": [],
+    "year": "1967",
+    "release_date": "1967-02-07",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-11-29",
+    "id": 2846
+  },
+  {
+    "ytId": "lVZmX66XOEo",
+    "tmdbId": 1542267,
+    "title": "A Crime Story",
+    "poster_path": "/yVY2WtirqgSu9zZaLcYlFP2MILN.jpg",
+    "genre_ids": [
+      80,
+      35,
+      18
+    ],
+    "year": "2026",
+    "release_date": "2026-06-30",
+    "rating": 3,
+    "original_language": "en",
+    "channelName": "The Midnight Screening",
+    "addedAt": "2026-11-29",
+    "id": 2845
+  },
+  {
+    "ytId": "-7dIykOPe9E",
+    "tmdbId": 1120312,
+    "title": "Doomsday Meteor",
+    "poster_path": "/96y3KKjeskWMK6KSzyazX3XCHXc.jpg",
+    "genre_ids": [
+      878,
+      28,
+      53
+    ],
+    "year": "2023",
+    "release_date": "2023-04-28",
+    "rating": 4.6,
+    "original_language": "en",
+    "channelName": "Disaster Zone Movies",
+    "addedAt": "2026-11-29",
+    "id": 2844
+  },
+  {
+    "ytId": "fS3otytlnv4",
+    "tmdbId": 47918,
+    "title": "White Rush",
+    "poster_path": "/5C2xuoQ9fMUwoS4gjThH0JCeRUZ.jpg",
+    "genre_ids": [
+      28
+    ],
+    "year": "2003",
+    "release_date": "2003-01-01",
+    "rating": 5.1,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-11-29",
+    "id": 2843
+  },
+  {
+    "ytId": "vNzCK_bLAKw",
+    "tmdbId": 493282,
+    "title": "Christmas Time",
+    "poster_path": "/7wrZObxDO54wPNl3ZsLDId4xCbx.jpg",
+    "genre_ids": [
+      35,
+      10751
+    ],
+    "year": "2017",
+    "release_date": "2017-12-02",
+    "rating": 5.4,
+    "original_language": "en",
+    "channelName": "The Cinematics Movies",
+    "addedAt": "2026-11-29",
+    "id": 2842
+  },
+  {
     "ytId": "BAnUD1SouS8",
     "tmdbId": 770492,
     "title": "Break Even",
