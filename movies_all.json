@@ -1,5 +1,232 @@
 [
   {
+    "ytId": "autfe5aW2Ko",
+    "tmdbId": 601844,
+    "title": "Becky",
+    "poster_path": "/9wqKF883Kn9c0SZV4ZmkIkFhBLh.jpg",
+    "genre_ids": [
+      53,
+      27,
+      28
+    ],
+    "year": "2020",
+    "release_date": "2020-07-23",
+    "rating": 6.3,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2868
+  },
+  {
+    "ytId": "wawyR9Msgnk",
+    "tmdbId": 978993,
+    "title": "A Nashville Wish",
+    "poster_path": "/a963fQSWOKQ17nigJONaiXcXgzj.jpg",
+    "genre_ids": [
+      10749,
+      18,
+      10402
+    ],
+    "year": "2024",
+    "release_date": "2024-02-02",
+    "rating": 9.3,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2867
+  },
+  {
+    "ytId": "Nd-1JOHYyyU",
+    "tmdbId": 1058727,
+    "title": "A Taste of Love",
+    "poster_path": "/uqxTrFaPJkxYqUpLGBwfzrgfE3M.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      10770
+    ],
+    "year": "2024",
+    "release_date": "2024-02-19",
+    "rating": 6.5,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2866
+  },
+  {
+    "ytId": "NUa5LYXTc44",
+    "tmdbId": 1434664,
+    "title": "A Season for Love",
+    "poster_path": "/ghm5xZgIZfcuOooNilUkfT3KoIq.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "year": "2025",
+    "release_date": "2025-06-03",
+    "rating": 6,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2865
+  },
+  {
+    "ytId": "-M580iyviAs",
+    "tmdbId": 220343,
+    "title": "Anna Karenina",
+    "poster_path": "/tYFtgpDmf38flrI5lTT4SLtNwKr.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      10770
+    ],
+    "year": "1985",
+    "release_date": "1985-03-26",
+    "rating": 5.6,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2864
+  },
+  {
+    "ytId": "xUGMvmpZEd8",
+    "tmdbId": 143966,
+    "title": "Perfect Child",
+    "poster_path": "/rqrVg3IKsYKAyu4eO54MrvTOEaA.jpg",
+    "genre_ids": [
+      18,
+      53,
+      10770
+    ],
+    "year": "2007",
+    "release_date": "2007-08-06",
+    "rating": 5.2,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2863
+  },
+  {
+    "ytId": "IMuJNnQyn-4",
+    "tmdbId": 22094,
+    "title": "Hard Times",
+    "poster_path": "/yWIh8cMGd9XubkdhJB2TJ7buGy3.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "1975",
+    "release_date": "1975-08-13",
+    "rating": 6.8,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2862
+  },
+  {
+    "ytId": "GaFs4z-yz-s",
+    "tmdbId": 43947,
+    "title": "I Spit on Your Grave",
+    "poster_path": "/sD5mBllYcBR5sQTyR2VGYhpHf6B.jpg",
+    "genre_ids": [
+      53,
+      80,
+      27
+    ],
+    "year": "2010",
+    "release_date": "2010-06-17",
+    "rating": 6.513,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2861
+  },
+  {
+    "ytId": "iZ9h-XBkBrE",
+    "tmdbId": 441601,
+    "title": "GadgetGang in Outer Space",
+    "poster_path": "/qZPPRLbzaEUQsHsQj6122xfq1nR.jpg",
+    "genre_ids": [
+      16,
+      12,
+      10751,
+      14,
+      878
+    ],
+    "year": "2017",
+    "release_date": "2017-02-23",
+    "rating": 5.3,
+    "original_language": "pt",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2860
+  },
+  {
+    "ytId": "bKuQO2Gp5Ls",
+    "tmdbId": 964626,
+    "title": "7th Secret",
+    "poster_path": "/x7GFgwzMWYO717pcqLhboMcRU5L.jpg",
+    "genre_ids": [
+      53
+    ],
+    "year": "2023",
+    "release_date": "2023-01-05",
+    "rating": 3.5,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-11-30",
+    "id": 2859
+  },
+  {
+    "ytId": "nOJiLMWZiGg",
+    "tmdbId": 665018,
+    "title": "Being",
+    "poster_path": "/vus5ZYLR6XSPe7nPEu5XpZdwWX3.jpg",
+    "genre_ids": [
+      18,
+      878
+    ],
+    "year": "2020",
+    "release_date": "2020-01-07",
+    "rating": 4.3,
+    "original_language": "en",
+    "channelName": "The Midnight Screening",
+    "addedAt": "2026-11-30",
+    "id": 2858
+  },
+  {
+    "ytId": "d4C8og4ECC0",
+    "tmdbId": 1548546,
+    "title": "Blue Skies on Mars",
+    "poster_path": "/2p534Gt3J6Cj3GXltEjmdDHkYiD.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "year": "2026",
+    "release_date": "2026-01-30",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-11-30",
+    "id": 2857
+  },
+  {
+    "ytId": "cKhQ56C6sCw",
+    "tmdbId": 986197,
+    "title": "End Times",
+    "poster_path": "/b9YdarO5jP7x4d07EzlDSDaS3Ve.jpg",
+    "genre_ids": [
+      27
+    ],
+    "year": "2023",
+    "release_date": "2023-07-14",
+    "rating": 4.3,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-11-30",
+    "id": 2856
+  },
+  {
     "ytId": "ngZ5cBfhbh0",
     "tmdbId": 268321,
     "title": "Squatters",

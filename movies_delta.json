@@ -1,5 +1,232 @@
 [
   {
+    "ytId": "autfe5aW2Ko",
+    "tmdbId": 601844,
+    "title": "Becky",
+    "poster_path": "/9wqKF883Kn9c0SZV4ZmkIkFhBLh.jpg",
+    "genre_ids": [
+      53,
+      27,
+      28
+    ],
+    "year": "2020",
+    "release_date": "2020-07-23",
+    "rating": 6.3,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2868
+  },
+  {
+    "ytId": "wawyR9Msgnk",
+    "tmdbId": 978993,
+    "title": "A Nashville Wish",
+    "poster_path": "/a963fQSWOKQ17nigJONaiXcXgzj.jpg",
+    "genre_ids": [
+      10749,
+      18,
+      10402
+    ],
+    "year": "2024",
+    "release_date": "2024-02-02",
+    "rating": 9.3,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2867
+  },
+  {
+    "ytId": "Nd-1JOHYyyU",
+    "tmdbId": 1058727,
+    "title": "A Taste of Love",
+    "poster_path": "/uqxTrFaPJkxYqUpLGBwfzrgfE3M.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      10770
+    ],
+    "year": "2024",
+    "release_date": "2024-02-19",
+    "rating": 6.5,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2866
+  },
+  {
+    "ytId": "NUa5LYXTc44",
+    "tmdbId": 1434664,
+    "title": "A Season for Love",
+    "poster_path": "/ghm5xZgIZfcuOooNilUkfT3KoIq.jpg",
+    "genre_ids": [
+      18,
+      10749
+    ],
+    "year": "2025",
+    "release_date": "2025-06-03",
+    "rating": 6,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2865
+  },
+  {
+    "ytId": "-M580iyviAs",
+    "tmdbId": 220343,
+    "title": "Anna Karenina",
+    "poster_path": "/tYFtgpDmf38flrI5lTT4SLtNwKr.jpg",
+    "genre_ids": [
+      18,
+      10749,
+      10770
+    ],
+    "year": "1985",
+    "release_date": "1985-03-26",
+    "rating": 5.6,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2864
+  },
+  {
+    "ytId": "xUGMvmpZEd8",
+    "tmdbId": 143966,
+    "title": "Perfect Child",
+    "poster_path": "/rqrVg3IKsYKAyu4eO54MrvTOEaA.jpg",
+    "genre_ids": [
+      18,
+      53,
+      10770
+    ],
+    "year": "2007",
+    "release_date": "2007-08-06",
+    "rating": 5.2,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2863
+  },
+  {
+    "ytId": "IMuJNnQyn-4",
+    "tmdbId": 22094,
+    "title": "Hard Times",
+    "poster_path": "/yWIh8cMGd9XubkdhJB2TJ7buGy3.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "1975",
+    "release_date": "1975-08-13",
+    "rating": 6.8,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2862
+  },
+  {
+    "ytId": "GaFs4z-yz-s",
+    "tmdbId": 43947,
+    "title": "I Spit on Your Grave",
+    "poster_path": "/sD5mBllYcBR5sQTyR2VGYhpHf6B.jpg",
+    "genre_ids": [
+      53,
+      80,
+      27
+    ],
+    "year": "2010",
+    "release_date": "2010-06-17",
+    "rating": 6.513,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2861
+  },
+  {
+    "ytId": "iZ9h-XBkBrE",
+    "tmdbId": 441601,
+    "title": "GadgetGang in Outer Space",
+    "poster_path": "/qZPPRLbzaEUQsHsQj6122xfq1nR.jpg",
+    "genre_ids": [
+      16,
+      12,
+      10751,
+      14,
+      878
+    ],
+    "year": "2017",
+    "release_date": "2017-02-23",
+    "rating": 5.3,
+    "original_language": "pt",
+    "channelName": "StreamCore",
+    "addedAt": "2026-11-30",
+    "id": 2860
+  },
+  {
+    "ytId": "bKuQO2Gp5Ls",
+    "tmdbId": 964626,
+    "title": "7th Secret",
+    "poster_path": "/x7GFgwzMWYO717pcqLhboMcRU5L.jpg",
+    "genre_ids": [
+      53
+    ],
+    "year": "2023",
+    "release_date": "2023-01-05",
+    "rating": 3.5,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-11-30",
+    "id": 2859
+  },
+  {
+    "ytId": "nOJiLMWZiGg",
+    "tmdbId": 665018,
+    "title": "Being",
+    "poster_path": "/vus5ZYLR6XSPe7nPEu5XpZdwWX3.jpg",
+    "genre_ids": [
+      18,
+      878
+    ],
+    "year": "2020",
+    "release_date": "2020-01-07",
+    "rating": 4.3,
+    "original_language": "en",
+    "channelName": "The Midnight Screening",
+    "addedAt": "2026-11-30",
+    "id": 2858
+  },
+  {
+    "ytId": "d4C8og4ECC0",
+    "tmdbId": 1548546,
+    "title": "Blue Skies on Mars",
+    "poster_path": "/2p534Gt3J6Cj3GXltEjmdDHkYiD.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "year": "2026",
+    "release_date": "2026-01-30",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-11-30",
+    "id": 2857
+  },
+  {
+    "ytId": "cKhQ56C6sCw",
+    "tmdbId": 986197,
+    "title": "End Times",
+    "poster_path": "/b9YdarO5jP7x4d07EzlDSDaS3Ve.jpg",
+    "genre_ids": [
+      27
+    ],
+    "year": "2023",
+    "release_date": "2023-07-14",
+    "rating": 4.3,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-11-30",
+    "id": 2856
+  },
+  {
     "ytId": "ngZ5cBfhbh0",
     "tmdbId": 268321,
     "title": "Squatters",
@@ -2355,229 +2582,5 @@
     "channelName": "Sci-Fi Central",
     "addedAt": "2026-11-05",
     "id": 2719
-  },
-  {
-    "ytId": "Rgb9s2eQnx0",
-    "tmdbId": 1185029,
-    "title": "Visitors from Hell: Paranormal Horror Stories",
-    "poster_path": "/iTZaiW5VOPVWVZZDrXEB9wCFK61.jpg",
-    "genre_ids": [
-      99,
-      27
-    ],
-    "year": "2023",
-    "release_date": "2023-10-01",
-    "rating": null,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2718
-  },
-  {
-    "ytId": "XmV2Jd_SMAI",
-    "tmdbId": 286372,
-    "title": "Treehouse",
-    "poster_path": "/6kOvkJDDi9qghFrQEkYlv2MDksq.jpg",
-    "genre_ids": [
-      53,
-      27,
-      9648
-    ],
-    "year": "2015",
-    "release_date": "2015-06-25",
-    "rating": 4.5,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2717
-  },
-  {
-    "ytId": "MtkME2TXeqI",
-    "tmdbId": 591459,
-    "title": "Pet Graveyard",
-    "poster_path": "/yj8vYLY5yrJC8AgNsLgJc5e1IY3.jpg",
-    "genre_ids": [
-      27
-    ],
-    "year": "2019",
-    "release_date": "2019-04-02",
-    "rating": 5.2,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2716
-  },
-  {
-    "ytId": "4MJDsITU9a0",
-    "tmdbId": 1666881,
-    "title": "Freeze",
-    "poster_path": "/eU3yhwmFisXk9dEfC6EsHXJbXgO.jpg",
-    "genre_ids": [
-      80,
-      28,
-      18,
-      35,
-      37
-    ],
-    "year": "2026",
-    "release_date": "2026-03-25",
-    "rating": null,
-    "original_language": "it",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2715
-  },
-  {
-    "ytId": "jxCsfe9KJHU",
-    "tmdbId": 1574181,
-    "title": "Inthralled",
-    "poster_path": "/7mnv3Dcyskyyrthdi8ataaNsacG.jpg",
-    "genre_ids": [
-      53
-    ],
-    "year": "2025",
-    "release_date": "2025-10-07",
-    "rating": 4,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2714
-  },
-  {
-    "ytId": "ZvOyYLBv4Sg",
-    "tmdbId": 339992,
-    "title": "The Redwood Massacre",
-    "poster_path": "/tzMrAlzURdxRD0wpai3zTPozKAn.jpg",
-    "genre_ids": [
-      27
-    ],
-    "year": "2014",
-    "release_date": "2014-09-28",
-    "rating": 3.9,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2713
-  },
-  {
-    "ytId": "30LoYZiIo9w",
-    "tmdbId": 981347,
-    "title": "The Loch Ness Horror",
-    "poster_path": "/fFdG5U2PzhRrHRpbbORQrcAMn8D.jpg",
-    "genre_ids": [
-      27,
-      878
-    ],
-    "year": "2023",
-    "release_date": "2023-11-07",
-    "rating": 5.3,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2712
-  },
-  {
-    "ytId": "6KPnMkMCs-o",
-    "tmdbId": 341741,
-    "title": "Don't Speak",
-    "poster_path": "/6bUckj6vh1zbPoYWBIPolc3S0P2.jpg",
-    "genre_ids": [
-      53,
-      27,
-      9648
-    ],
-    "year": "2015",
-    "release_date": "2015-10-10",
-    "rating": 2.9,
-    "original_language": "es",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2711
-  },
-  {
-    "ytId": "E47SZlg5dRA",
-    "tmdbId": 10063,
-    "title": "The Breed",
-    "poster_path": "/84wIp36RZ1zpVBoJTjwzGjZVRxD.jpg",
-    "genre_ids": [
-      53,
-      27
-    ],
-    "year": "2006",
-    "release_date": "2006-05-17",
-    "rating": 5.49,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-05",
-    "id": 2710
-  },
-  {
-    "ytId": "MpZcdvPtYIo",
-    "tmdbId": 1357809,
-    "title": "The Bird Catcher",
-    "poster_path": "/lJ3TcLdXLdmsjcMtAehRYC8lovB.jpg",
-    "genre_ids": [
-      16
-    ],
-    "year": "1984",
-    "release_date": "1984-02-14",
-    "rating": null,
-    "original_language": "ru",
-    "channelName": "V Movies",
-    "addedAt": "2026-11-05",
-    "id": 2709
-  },
-  {
-    "ytId": "J3ftExcNviA",
-    "tmdbId": 525554,
-    "title": "The Bouncer",
-    "poster_path": "/w7rFgyr7rujNYRex9oxzG26Zq6z.jpg",
-    "genre_ids": [
-      28,
-      18,
-      53
-    ],
-    "year": "2018",
-    "release_date": "2018-08-22",
-    "rating": 6.246,
-    "original_language": "fr",
-    "channelName": "V Movies",
-    "addedAt": "2026-11-05",
-    "id": 2708
-  },
-  {
-    "ytId": "Zd7Vr3S6-6s",
-    "tmdbId": 117550,
-    "title": "Helga: She Wolf of Stilberg",
-    "poster_path": "/j6UsjINEgL0Ox7LOOr29Z9KMwvA.jpg",
-    "genre_ids": [
-      18,
-      53,
-      27
-    ],
-    "year": "1977",
-    "release_date": "1977-10-20",
-    "rating": 4.1,
-    "original_language": "fr",
-    "channelName": "V Movies",
-    "addedAt": "2026-11-05",
-    "id": 2707
-  },
-  {
-    "ytId": "RIqW6yN1oCo",
-    "tmdbId": 35951,
-    "title": "Dark Asylum",
-    "poster_path": "/zyta5ZffNU1SExVQNHW5dZiskqJ.jpg",
-    "genre_ids": [
-      53,
-      27
-    ],
-    "year": "2001",
-    "release_date": "2001-11-08",
-    "rating": 4.1,
-    "original_language": "en",
-    "channelName": "The Cinematics Movies",
-    "addedAt": "2026-11-05",
-    "id": 2706
   }
 ]
