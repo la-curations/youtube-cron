@@ -11,14 +11,14 @@
     "name": "V Movies",
     "nextPageToken": "EAAaH1BUOkNKWUJJaEF4UkRRNU1UQXpSVGhETlVRd01rRTU",
     "isHistoryComplete": false,
-    "count": 290
+    "count": 291
   },
   {
     "channelId": "UCOpzwVUNsep7FpN5687XYEA",
     "name": "Sci-Fi Central",
     "nextPageToken": "EAAaH1BUOkNQUURJaEExTVRaQlFqVTNSRVk1TmpBd05UUkQ",
     "isHistoryComplete": false,
-    "count": 165
+    "count": 166
   },
   {
     "channelId": "UC_MyK1SmeN2Sji4uBEckYaA",
@@ -32,7 +32,7 @@
     "name": "The Midnight Screening",
     "nextPageToken": null,
     "isHistoryComplete": true,
-    "count": 301
+    "count": 302
   },
   {
     "channelId": "UCVFYikepF-avelvuIaQ_lHA",
@@ -46,7 +46,7 @@
     "name": "Movie Central",
     "nextPageToken": null,
     "isHistoryComplete": true,
-    "count": 941
+    "count": 948
   },
   {
     "channelId": "UC8IHAQMuiJdY6ALuhG7iU8Q",
@@ -74,7 +74,7 @@
     "name": "StreamCore",
     "nextPageToken": "EAAaH1BUOkNKWUJJaEJEUWpSR09EazBOemt6TkVVeVFUZzI",
     "isHistoryComplete": false,
-    "count": 108
+    "count": 109
   },
   {
     "channelId": "UCOBMTKkkVlOi6-zCYg6R9zQ",
