@@ -1,5 +1,186 @@
 [
   {
+    "ytId": "nTSmr_5_ySM",
+    "tmdbId": 92283,
+    "title": "I Never Sang for My Father",
+    "poster_path": "/o494qtKJgd5IU21sMjdc5tTd7fQ.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "1970",
+    "release_date": "1970-10-18",
+    "rating": 6.716,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-09",
+    "id": 2916
+  },
+  {
+    "ytId": "O17qb91oKYY",
+    "tmdbId": 1315895,
+    "title": "Dance Rivals",
+    "poster_path": "/jtOmItYdu9LqIs1hNwjJ1v21Tdl.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "year": "2024",
+    "release_date": "2024-07-14",
+    "rating": 8,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-09",
+    "id": 2915
+  },
+  {
+    "ytId": "78kIEtnpAyk",
+    "tmdbId": 1057770,
+    "title": "Matthew",
+    "poster_path": "/kP0DzM1pvarCCQeT4m4BMbeiV8L.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "2022",
+    "release_date": "2022-12-03",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Disaster Zone Movies",
+    "addedAt": "2026-12-09",
+    "id": 2914
+  },
+  {
+    "ytId": "9-IeDqXvfrk",
+    "tmdbId": 1155102,
+    "title": "Werewolf Santa",
+    "poster_path": "/6HknIppdghf7lqiv9rXA8O8KyyT.jpg",
+    "genre_ids": [
+      27,
+      35
+    ],
+    "year": "2023",
+    "release_date": "2023-08-25",
+    "rating": 6.143,
+    "original_language": "en",
+    "channelName": "Disaster Zone Movies",
+    "addedAt": "2026-12-09",
+    "id": 2913
+  },
+  {
+    "ytId": "lx4pmCYHG40",
+    "tmdbId": 844636,
+    "title": "Jungle Run",
+    "poster_path": "/n6jf8Un9VX3Sw8ZhQUFuFSG0nij.jpg",
+    "genre_ids": [
+      12,
+      28,
+      10770
+    ],
+    "year": "2021",
+    "release_date": "2021-06-24",
+    "rating": 5.9,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-09",
+    "id": 2912
+  },
+  {
+    "ytId": "2p4iL9fn8aM",
+    "tmdbId": 1819519,
+    "title": "Gary, Barry, Larry and Countess of Noral",
+    "poster_path": "/fyQqOHT5IbH8woS7SB7ds6yla39.jpg",
+    "genre_ids": [
+      12
+    ],
+    "year": "2025",
+    "release_date": "2025-01-14",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-09",
+    "id": 2911
+  },
+  {
+    "ytId": "fp2r8SW-bzE",
+    "tmdbId": 1220797,
+    "title": "Golden Eagle",
+    "poster_path": "/j8b7v3WfU6Tj1e8qNFfbciX0zpJ.jpg",
+    "genre_ids": [],
+    "year": "1967",
+    "release_date": "1967-06-16",
+    "rating": 7,
+    "original_language": "cn",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2910
+  },
+  {
+    "ytId": "uIrLF9ioB20",
+    "tmdbId": 125666,
+    "title": "Killer Shark",
+    "poster_path": "/jrsfNufTn6gyK3konfpFvuNsmVm.jpg",
+    "genre_ids": [
+      12
+    ],
+    "year": "1950",
+    "release_date": "1950-03-19",
+    "rating": 6.4,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2909
+  },
+  {
+    "ytId": "jIypn9Nx0Yo",
+    "tmdbId": 278825,
+    "title": "Extreme Force",
+    "poster_path": "/5wcJuw5WPA00cUzhC3eCSta1VwS.jpg",
+    "genre_ids": [
+      28
+    ],
+    "year": "2001",
+    "release_date": "2001-01-01",
+    "rating": 4.5,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2908
+  },
+  {
+    "ytId": "DQpzZLfEheo",
+    "tmdbId": 938596,
+    "title": "Bull Shark",
+    "poster_path": "/wGE4ImqYjJZQi3xFu4I2OLm8m0w.jpg",
+    "genre_ids": [
+      27,
+      53,
+      35
+    ],
+    "year": "2022",
+    "release_date": "2022-02-05",
+    "rating": 5.4,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2907
+  },
+  {
+    "ytId": "3sTe81Q4CbQ",
+    "tmdbId": 36087,
+    "title": "Killer Bees",
+    "poster_path": "/ArFDhRI2FgqiiO5YBUIpKnp6Kd9.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "year": "2002",
+    "release_date": "2002-11-19",
+    "rating": 3.8,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2906
+  },
+  {
     "ytId": "5F6bFvOyVJM",
     "tmdbId": 340247,
     "title": "The Challenger",
@@ -2385,187 +2566,5 @@
     "channelName": "Sci-Fi Central",
     "addedAt": "2026-11-17",
     "id": 2767
-  },
-  {
-    "ytId": "Ge2cgO_qDEg",
-    "tmdbId": 675554,
-    "title": "Amityville Island",
-    "poster_path": "/eS0Az3kyZSVKmUmSutjhC6G6y2V.jpg",
-    "genre_ids": [
-      27
-    ],
-    "year": "2020",
-    "release_date": "2020-02-21",
-    "rating": 2.9,
-    "original_language": "en",
-    "channelName": "V Movies",
-    "addedAt": "2026-11-17",
-    "id": 2766
-  },
-  {
-    "ytId": "okMjjRtfZCM",
-    "tmdbId": 89465,
-    "title": "Stranger by Night",
-    "poster_path": "/50htGCyAdu3kxdYcLnKuSIVsVGC.jpg",
-    "genre_ids": [
-      53
-    ],
-    "year": "1994",
-    "release_date": "1994-11-23",
-    "rating": 4.2,
-    "original_language": "en",
-    "channelName": "The Cinematics Movies",
-    "addedAt": "2026-11-17",
-    "id": 2765
-  },
-  {
-    "ytId": "Tv7jCfamvOQ",
-    "tmdbId": 1118195,
-    "title": "Miracle in East Texas",
-    "poster_path": "/vgBGPUm4clPU5DC3SuC1Q5ZPPpC.jpg",
-    "genre_ids": [
-      18
-    ],
-    "year": "2020",
-    "release_date": "2020-02-07",
-    "rating": 4,
-    "original_language": "en",
-    "channelName": "The Cinematics Movies",
-    "addedAt": "2026-11-17",
-    "id": 2764
-  },
-  {
-    "ytId": "LS7AHnKibNA",
-    "tmdbId": 472722,
-    "title": "Party Boat",
-    "poster_path": "/kWk9NJvlEqIcl98wK3nQDYTFmys.jpg",
-    "genre_ids": [
-      35
-    ],
-    "year": "2017",
-    "release_date": "2017-09-15",
-    "rating": 5.8,
-    "original_language": "en",
-    "channelName": "StreamCore",
-    "addedAt": "2026-11-11",
-    "id": 2763
-  },
-  {
-    "ytId": "r23cVFuSx4o",
-    "tmdbId": 23159,
-    "title": "The Talk of the Town",
-    "poster_path": "/naMSxieb5cD1bGCu0rZ7zLJ6mtA.jpg",
-    "genre_ids": [
-      35,
-      18,
-      10749
-    ],
-    "year": "1942",
-    "release_date": "1942-08-20",
-    "rating": 7.4,
-    "original_language": "en",
-    "channelName": "StreamCore",
-    "addedAt": "2026-11-11",
-    "id": 2762
-  },
-  {
-    "ytId": "XX8gYDXE8Jw",
-    "tmdbId": 1171664,
-    "title": "Federal Reserves",
-    "poster_path": null,
-    "genre_ids": [],
-    "year": "",
-    "release_date": null,
-    "rating": null,
-    "original_language": "en",
-    "channelName": "StreamCore",
-    "addedAt": "2026-11-11",
-    "id": 2761
-  },
-  {
-    "ytId": "H9Yjuul5GIU",
-    "tmdbId": 111969,
-    "title": "Stuck in Love",
-    "poster_path": "/byic4VFVrpPyjDWK54CcsxYWW85.jpg",
-    "genre_ids": [
-      18,
-      35,
-      10749
-    ],
-    "year": "2013",
-    "release_date": "2013-06-14",
-    "rating": 7.369,
-    "original_language": "en",
-    "channelName": "FilmRise Movies",
-    "addedAt": "2026-11-11",
-    "id": 2760
-  },
-  {
-    "ytId": "3Eh7dVNKWNU",
-    "tmdbId": 685411,
-    "title": "Marvelous and the Black Hole",
-    "poster_path": "/p8JiuRrSdg6qXNnJWTqOftTy6D.jpg",
-    "genre_ids": [
-      35,
-      18
-    ],
-    "year": "2022",
-    "release_date": "2022-04-22",
-    "rating": 6.519,
-    "original_language": "en",
-    "channelName": "FilmRise Movies",
-    "addedAt": "2026-11-11",
-    "id": 2759
-  },
-  {
-    "ytId": "1NKq2wL_CcY",
-    "tmdbId": 1662051,
-    "title": "Shadows",
-    "poster_path": "/2s5IHmo37qoaBLCxrgyXNRunntV.jpg",
-    "genre_ids": [
-      27,
-      53
-    ],
-    "year": "2026",
-    "release_date": "2026-04-05",
-    "rating": null,
-    "original_language": "pt",
-    "channelName": "Movie Central",
-    "addedAt": "2026-11-11",
-    "id": 2758
-  },
-  {
-    "ytId": "qQCp3KR3ToI",
-    "tmdbId": 1613798,
-    "title": "Vengeance",
-    "poster_path": "/ygWXPL0RS91JyJPNOfK34eV3bRE.jpg",
-    "genre_ids": [
-      28,
-      53
-    ],
-    "year": "2026",
-    "release_date": "2026-02-26",
-    "rating": 7.539,
-    "original_language": "es",
-    "channelName": "Movie Central",
-    "addedAt": "2026-11-11",
-    "id": 2757
-  },
-  {
-    "ytId": "9LxNXP5l0-U",
-    "tmdbId": 1771692,
-    "title": "Bòghes – The story of a Sardinian choir in New York",
-    "poster_path": "/hit82Ct4iM1JlQWMebNBsDL5Alq.jpg",
-    "genre_ids": [
-      99,
-      10402
-    ],
-    "year": "2026",
-    "release_date": "2026-09-18",
-    "rating": null,
-    "original_language": "it",
-    "channelName": "Movie Central",
-    "addedAt": "2026-11-11",
-    "id": 2756
   }
 ]

@@ -1,5 +1,186 @@
 [
   {
+    "ytId": "nTSmr_5_ySM",
+    "tmdbId": 92283,
+    "title": "I Never Sang for My Father",
+    "poster_path": "/o494qtKJgd5IU21sMjdc5tTd7fQ.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "1970",
+    "release_date": "1970-10-18",
+    "rating": 6.716,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-09",
+    "id": 2916
+  },
+  {
+    "ytId": "O17qb91oKYY",
+    "tmdbId": 1315895,
+    "title": "Dance Rivals",
+    "poster_path": "/jtOmItYdu9LqIs1hNwjJ1v21Tdl.jpg",
+    "genre_ids": [
+      18,
+      10751
+    ],
+    "year": "2024",
+    "release_date": "2024-07-14",
+    "rating": 8,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-09",
+    "id": 2915
+  },
+  {
+    "ytId": "78kIEtnpAyk",
+    "tmdbId": 1057770,
+    "title": "Matthew",
+    "poster_path": "/kP0DzM1pvarCCQeT4m4BMbeiV8L.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "2022",
+    "release_date": "2022-12-03",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Disaster Zone Movies",
+    "addedAt": "2026-12-09",
+    "id": 2914
+  },
+  {
+    "ytId": "9-IeDqXvfrk",
+    "tmdbId": 1155102,
+    "title": "Werewolf Santa",
+    "poster_path": "/6HknIppdghf7lqiv9rXA8O8KyyT.jpg",
+    "genre_ids": [
+      27,
+      35
+    ],
+    "year": "2023",
+    "release_date": "2023-08-25",
+    "rating": 6.143,
+    "original_language": "en",
+    "channelName": "Disaster Zone Movies",
+    "addedAt": "2026-12-09",
+    "id": 2913
+  },
+  {
+    "ytId": "lx4pmCYHG40",
+    "tmdbId": 844636,
+    "title": "Jungle Run",
+    "poster_path": "/n6jf8Un9VX3Sw8ZhQUFuFSG0nij.jpg",
+    "genre_ids": [
+      12,
+      28,
+      10770
+    ],
+    "year": "2021",
+    "release_date": "2021-06-24",
+    "rating": 5.9,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-09",
+    "id": 2912
+  },
+  {
+    "ytId": "2p4iL9fn8aM",
+    "tmdbId": 1819519,
+    "title": "Gary, Barry, Larry and Countess of Noral",
+    "poster_path": "/fyQqOHT5IbH8woS7SB7ds6yla39.jpg",
+    "genre_ids": [
+      12
+    ],
+    "year": "2025",
+    "release_date": "2025-01-14",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-09",
+    "id": 2911
+  },
+  {
+    "ytId": "fp2r8SW-bzE",
+    "tmdbId": 1220797,
+    "title": "Golden Eagle",
+    "poster_path": "/j8b7v3WfU6Tj1e8qNFfbciX0zpJ.jpg",
+    "genre_ids": [],
+    "year": "1967",
+    "release_date": "1967-06-16",
+    "rating": 7,
+    "original_language": "cn",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2910
+  },
+  {
+    "ytId": "uIrLF9ioB20",
+    "tmdbId": 125666,
+    "title": "Killer Shark",
+    "poster_path": "/jrsfNufTn6gyK3konfpFvuNsmVm.jpg",
+    "genre_ids": [
+      12
+    ],
+    "year": "1950",
+    "release_date": "1950-03-19",
+    "rating": 6.4,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2909
+  },
+  {
+    "ytId": "jIypn9Nx0Yo",
+    "tmdbId": 278825,
+    "title": "Extreme Force",
+    "poster_path": "/5wcJuw5WPA00cUzhC3eCSta1VwS.jpg",
+    "genre_ids": [
+      28
+    ],
+    "year": "2001",
+    "release_date": "2001-01-01",
+    "rating": 4.5,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2908
+  },
+  {
+    "ytId": "DQpzZLfEheo",
+    "tmdbId": 938596,
+    "title": "Bull Shark",
+    "poster_path": "/wGE4ImqYjJZQi3xFu4I2OLm8m0w.jpg",
+    "genre_ids": [
+      27,
+      53,
+      35
+    ],
+    "year": "2022",
+    "release_date": "2022-02-05",
+    "rating": 5.4,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2907
+  },
+  {
+    "ytId": "3sTe81Q4CbQ",
+    "tmdbId": 36087,
+    "title": "Killer Bees",
+    "poster_path": "/ArFDhRI2FgqiiO5YBUIpKnp6Kd9.jpg",
+    "genre_ids": [
+      28,
+      53
+    ],
+    "year": "2002",
+    "release_date": "2002-11-19",
+    "rating": 3.8,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-09",
+    "id": 2906
+  },
+  {
     "ytId": "5F6bFvOyVJM",
     "tmdbId": 340247,
     "title": "The Challenger",
