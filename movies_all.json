@@ -1,5 +1,90 @@
 [
   {
+    "ytId": "Wv6VIkkgqV0",
+    "tmdbId": 512747,
+    "title": "The Bromley Boys",
+    "poster_path": "/AoISw2L3HnhNOxPhWUIr4SRFMgT.jpg",
+    "genre_ids": [
+      35
+    ],
+    "year": "2018",
+    "release_date": "2018-06-01",
+    "rating": 5.9,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-10",
+    "id": 2921
+  },
+  {
+    "ytId": "kW1TWLz_I-o",
+    "tmdbId": 215137,
+    "title": "The Hard Truth",
+    "poster_path": "/fmmwhrKN9DIdwqxdEuWuUiLaPwJ.jpg",
+    "genre_ids": [
+      28,
+      80,
+      53
+    ],
+    "year": "1994",
+    "release_date": "1994-11-23",
+    "rating": 3.714,
+    "original_language": "en",
+    "channelName": "The Midnight Screening",
+    "addedAt": "2026-12-10",
+    "id": 2920
+  },
+  {
+    "ytId": "_SAPb9cgNQ4",
+    "tmdbId": 370097,
+    "title": "Stormageddon",
+    "poster_path": "/loZHFn4RoTeh4t1I4hS01DRYF7q.jpg",
+    "genre_ids": [
+      28,
+      18,
+      53,
+      878
+    ],
+    "year": "2015",
+    "release_date": "2015-11-18",
+    "rating": 6.066,
+    "original_language": "en",
+    "channelName": "Disaster Zone Movies",
+    "addedAt": "2026-12-10",
+    "id": 2919
+  },
+  {
+    "ytId": "tA68cSdptao",
+    "tmdbId": 1572065,
+    "title": "Mermaid Vs. Shark",
+    "poster_path": "/mwiVRn4BqzohABVAH4M8s6GNkPB.jpg",
+    "genre_ids": [
+      27
+    ],
+    "year": "2026",
+    "release_date": "2026-05-01",
+    "rating": 1,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-10",
+    "id": 2918
+  },
+  {
+    "ytId": "2jql1UyEQSM",
+    "tmdbId": 903531,
+    "title": "Shockwaves",
+    "poster_path": "/mP52kB84012b9HIrb7Y7mkmVSzg.jpg",
+    "genre_ids": [
+      28
+    ],
+    "year": "2022",
+    "release_date": "2022-09-01",
+    "rating": 5,
+    "original_language": "en",
+    "channelName": "V Movies",
+    "addedAt": "2026-12-10",
+    "id": 2917
+  },
+  {
     "ytId": "nTSmr_5_ySM",
     "tmdbId": 92283,
     "title": "I Never Sang for My Father",
