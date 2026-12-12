@@ -1,5 +1,58 @@
 [
   {
+    "ytId": "KAW0jcvVc2A",
+    "tmdbId": 38925,
+    "title": "The Lords of Flatbush",
+    "poster_path": "/zmXNjWFK4zlkStngN2qdVZ9Vprh.jpg",
+    "genre_ids": [
+      18,
+      35,
+      10749
+    ],
+    "year": "1974",
+    "release_date": "1974-05-01",
+    "rating": 5.822,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-12",
+    "id": 2928
+  },
+  {
+    "ytId": "anbbnp6gtpg",
+    "tmdbId": 46537,
+    "title": "Dark and Stormy Night",
+    "poster_path": "/p0PQozh6HnVVEWfltEGv6TE9wEU.jpg",
+    "genre_ids": [
+      27,
+      35,
+      53,
+      9648
+    ],
+    "year": "2009",
+    "release_date": "2009-10-10",
+    "rating": 5.816,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-12",
+    "id": 2927
+  },
+  {
+    "ytId": "W3S00PrlEsM",
+    "tmdbId": 1041334,
+    "title": "Wonder Women",
+    "poster_path": "/dNnULBpfLMYYtPKogyPyRmVrjAa.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "2022",
+    "release_date": "2022-11-18",
+    "rating": 7.5,
+    "original_language": "ml",
+    "channelName": "Sony LIV Tamil",
+    "addedAt": "2026-12-12",
+    "id": 2926
+  },
+  {
     "ytId": "ODw_rk5JXnk",
     "tmdbId": 32307,
     "title": "Santa Claus Conquers the Martians",
