@@ -4,14 +4,14 @@
     "name": "The Cinematics Movies",
     "nextPageToken": null,
     "isHistoryComplete": true,
-    "count": 94
+    "count": 95
   },
   {
     "channelId": "UCPPPrnT5080hPMxK1N4QSjA",
     "name": "V Movies",
     "nextPageToken": "EAAaH1BUOkNNZ0JJaEJFTUVaRlJFSXpNVVkxTXpaR09FRTU",
     "isHistoryComplete": false,
-    "count": 301
+    "count": 302
   },
   {
     "channelId": "UCOpzwVUNsep7FpN5687XYEA",
@@ -74,7 +74,7 @@
     "name": "StreamCore",
     "nextPageToken": "EAAaH1BUOkNKWUJJaEJEUWpSR09EazBOemt6TkVVeVFUZzI",
     "isHistoryComplete": false,
-    "count": 116
+    "count": 117
   },
   {
     "channelId": "UCOBMTKkkVlOi6-zCYg6R9zQ",
