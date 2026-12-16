@@ -1,5 +1,325 @@
 [
   {
+    "ytId": "1AqwER2FG1c",
+    "tmdbId": 454051,
+    "title": "Taken Too Far",
+    "poster_path": "/xl6sjCw9aDa2whW9UnmyUfcAAoy.jpg",
+    "genre_ids": [
+      53,
+      10770
+    ],
+    "year": "2017",
+    "release_date": "2017-04-24",
+    "rating": 5.7,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2958
+  },
+  {
+    "ytId": "GUpk54UhunA",
+    "tmdbId": 98271,
+    "title": "Crash Landing",
+    "poster_path": "/uhbXK2jb0mE9pKOokMKzLR1vT1F.jpg",
+    "genre_ids": [
+      18
+    ],
+    "year": "1958",
+    "release_date": "1958-07-01",
+    "rating": 6.1,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2957
+  },
+  {
+    "ytId": "nz98ApT3eZQ",
+    "tmdbId": 1226667,
+    "title": "Mizery",
+    "poster_path": "/pKSG95QdtvQFE736oFGj6bB85iL.jpg",
+    "genre_ids": [],
+    "year": "2023",
+    "release_date": "2023-10-31",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2956
+  },
+  {
+    "ytId": "ygA3BC8ZC1Y",
+    "tmdbId": 507201,
+    "title": "The Unwilling",
+    "poster_path": "/2qDAk8SBnA88YXnRu4EvQzoobBi.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "year": "2017",
+    "release_date": "2017-03-01",
+    "rating": 3.8,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2955
+  },
+  {
+    "ytId": "Mx6QGapOr6s",
+    "tmdbId": 1133071,
+    "title": "Million to One",
+    "poster_path": "/l8Ck1Yjl6PzbYcmfnrOAWy1s0t8.jpg",
+    "genre_ids": [
+      10749,
+      35,
+      18
+    ],
+    "year": "2023",
+    "release_date": "2023-09-12",
+    "rating": 7.3,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2954
+  },
+  {
+    "ytId": "yFwdHr7topU",
+    "tmdbId": 252644,
+    "title": "God's Precious Jewels",
+    "poster_path": "/nE3myFciNSfq0bommfVWl7IUB8a.jpg",
+    "genre_ids": [
+      35,
+      18
+    ],
+    "year": "2013",
+    "release_date": "2013-01-01",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2953
+  },
+  {
+    "ytId": "u9zl-f4EQiA",
+    "tmdbId": 261550,
+    "title": "Three for the Show",
+    "poster_path": "/5OYXeAMBm3UFfexJB0I4TFyMsYC.jpg",
+    "genre_ids": [
+      10402,
+      35,
+      10749
+    ],
+    "year": "1955",
+    "release_date": "1955-02-24",
+    "rating": 5.9,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2952
+  },
+  {
+    "ytId": "fKfNTF7wbho",
+    "tmdbId": 1116875,
+    "title": "Falling for a Killer",
+    "poster_path": "/7gsKrD2Qqr0vVQsSF4hWYusyaWx.jpg",
+    "genre_ids": [
+      53,
+      10770
+    ],
+    "year": "2023",
+    "release_date": "2023-04-21",
+    "rating": 6.8,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2951
+  },
+  {
+    "ytId": "rvdUsXpaakc",
+    "tmdbId": 1133142,
+    "title": "Tom Cruise: The Last Movie Star",
+    "poster_path": "/eykwtACYOMMJdTO40vh70BpreUv.jpg",
+    "genre_ids": [
+      99
+    ],
+    "year": "2023",
+    "release_date": "2023-07-28",
+    "rating": 6.8,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2950
+  },
+  {
+    "ytId": "P-Vcta_45uU",
+    "tmdbId": 52770,
+    "title": "Things Change",
+    "poster_path": "/xKjGI2AAg5UHaBvVVR7oI865Zth.jpg",
+    "genre_ids": [
+      35,
+      80,
+      18
+    ],
+    "year": "1988",
+    "release_date": "1988-10-21",
+    "rating": 6.199,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2949
+  },
+  {
+    "ytId": "poX51lHcjeY",
+    "tmdbId": 80151,
+    "title": "Never Take Sweets from a Stranger",
+    "poster_path": "/5TC93BMF6XwDqSfzbSiGibYcWl2.jpg",
+    "genre_ids": [
+      18,
+      9648,
+      53
+    ],
+    "year": "1960",
+    "release_date": "1960-03-04",
+    "rating": 7.33,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2948
+  },
+  {
+    "ytId": "ZUydfqtMcvA",
+    "tmdbId": 29402,
+    "title": "Mr. Sardonicus",
+    "poster_path": "/ez4rSZu4WemlZVtm8Ss09U2Udoo.jpg",
+    "genre_ids": [
+      27,
+      9648
+    ],
+    "year": "1961",
+    "release_date": "1961-10-08",
+    "rating": 6.329,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2947
+  },
+  {
+    "ytId": "pe7l1nl12BU",
+    "tmdbId": 106121,
+    "title": "Martin and Lewis",
+    "poster_path": "/dZja66Mj3nk5TCBLcERjeZo3ZbN.jpg",
+    "genre_ids": [
+      35
+    ],
+    "year": "2002",
+    "release_date": "2002-11-24",
+    "rating": 6.2,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2946
+  },
+  {
+    "ytId": "dl2yFCC_O4w",
+    "tmdbId": 387773,
+    "title": "Little Bitches",
+    "poster_path": "/9qmyiAMBAF80DdNItPGdG5BcdZV.jpg",
+    "genre_ids": [
+      35,
+      10749,
+      18
+    ],
+    "year": "2018",
+    "release_date": "2018-01-23",
+    "rating": 5.3,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2945
+  },
+  {
+    "ytId": "Dfk3h0f0fZM",
+    "tmdbId": 146022,
+    "title": "Waiting For Angels",
+    "poster_path": "/kAecxzKzM1JazYgsbmwKasnCenp.jpg",
+    "genre_ids": [],
+    "year": "2012",
+    "release_date": "2012-05-08",
+    "rating": null,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2944
+  },
+  {
+    "ytId": "OJCF1ti8b0Y",
+    "tmdbId": 301334,
+    "title": "Una",
+    "poster_path": "/xvEhxYOHf7eKzLWeorlyrg3Dpru.jpg",
+    "genre_ids": [
+      18,
+      53
+    ],
+    "year": "2017",
+    "release_date": "2017-01-05",
+    "rating": 6,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-16",
+    "id": 2943
+  },
+  {
+    "ytId": "hV6FvDpfJq0",
+    "tmdbId": 1114928,
+    "title": "Bad Things",
+    "poster_path": "/bBGIKpwTFJgsCgdLqQS5qjUaTyG.jpg",
+    "genre_ids": [
+      27,
+      53
+    ],
+    "year": "2023",
+    "release_date": "2023-06-09",
+    "rating": 4.3,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-16",
+    "id": 2942
+  },
+  {
+    "ytId": "9LyniMxok_s",
+    "tmdbId": 120698,
+    "title": "I Am a Ghost",
+    "poster_path": "/cUGrMLCOWruUw1szmhSFo9HcOGo.jpg",
+    "genre_ids": [
+      18,
+      27,
+      53
+    ],
+    "year": "2012",
+    "release_date": "2012-10-14",
+    "rating": 5.274,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-16",
+    "id": 2941
+  },
+  {
+    "ytId": "18xPHygmHRI",
+    "tmdbId": 108049,
+    "title": "Spirits of the Air, Gremlins of the Clouds",
+    "poster_path": "/krD8aIWPfmUT3ZxEm41RB8m9qFi.jpg",
+    "genre_ids": [
+      12,
+      878
+    ],
+    "year": "1988",
+    "release_date": "1988-09-02",
+    "rating": 5.79,
+    "original_language": "en",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-16",
+    "id": 2940
+  },
+  {
     "ytId": "kweuzPG2Y_Q",
     "tmdbId": 1128204,
     "title": "Feed",
@@ -2235,333 +2555,5 @@
     "channelName": "Disaster Zone Movies",
     "addedAt": "2026-11-22",
     "id": 2809
-  },
-  {
-    "ytId": "XgSBYB97sdY",
-    "tmdbId": 456175,
-    "title": "Allegiance of Powers",
-    "poster_path": "/aMy87luDl7pdMvO4zaAuFrKwA9.jpg",
-    "genre_ids": [
-      878
-    ],
-    "year": "2017",
-    "release_date": "2017-12-02",
-    "rating": 2.2,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-22",
-    "id": 2808
-  },
-  {
-    "ytId": "ZriVfodM33M",
-    "tmdbId": 583911,
-    "title": "2050",
-    "poster_path": "/cSKXdkm38HIMsZZNYJDIOtfOV9B.jpg",
-    "genre_ids": [
-      18,
-      878,
-      35
-    ],
-    "year": "2019",
-    "release_date": "2019-03-01",
-    "rating": 4.3,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-22",
-    "id": 2807
-  },
-  {
-    "ytId": "QeExa5exQvg",
-    "tmdbId": 313515,
-    "title": "Dark Vengeance",
-    "poster_path": "/frBgIGKYp8mCXPoXTSqmVoALOty.jpg",
-    "genre_ids": [
-      28
-    ],
-    "year": "2011",
-    "release_date": "2011-08-02",
-    "rating": 5.7,
-    "original_language": "en",
-    "channelName": "V Movies",
-    "addedAt": "2026-11-22",
-    "id": 2806
-  },
-  {
-    "ytId": "UPVvv3WH4-w",
-    "tmdbId": 791121,
-    "title": "The Wilderness Road",
-    "poster_path": "/o5voscwNE3AXy2ZoewZiL3zSqHj.jpg",
-    "genre_ids": [
-      37,
-      28,
-      36
-    ],
-    "year": "2021",
-    "release_date": "2021-10-01",
-    "rating": null,
-    "original_language": "en",
-    "channelName": "V Movies",
-    "addedAt": "2026-11-22",
-    "id": 2805
-  },
-  {
-    "ytId": "VuMEl3tMEx8",
-    "tmdbId": 450768,
-    "title": "Only for One Night",
-    "poster_path": "/itF3zi543LCOicdzAXIuyqBZ0yz.jpg",
-    "genre_ids": [
-      18,
-      53
-    ],
-    "year": "2016",
-    "release_date": "2016-09-03",
-    "rating": 5,
-    "original_language": "en",
-    "channelName": "The Cinematics Movies",
-    "addedAt": "2026-11-22",
-    "id": 2804
-  },
-  {
-    "ytId": "xAGiUexS3XM",
-    "tmdbId": 287775,
-    "title": "Obsessions",
-    "poster_path": "/iUMHRtDvgxaSFI5FPSgZQBo2cm7.jpg",
-    "genre_ids": [
-      53,
-      80
-    ],
-    "year": "1969",
-    "release_date": "1969-08-15",
-    "rating": 4.6,
-    "original_language": "en",
-    "channelName": "StreamCore",
-    "addedAt": "2026-11-20",
-    "id": 2803
-  },
-  {
-    "ytId": "VTBvrMWGOBw",
-    "tmdbId": 10649,
-    "title": "The Enforcer",
-    "poster_path": "/l0W85fpnsfnpLSSF3D6bKKlH1dD.jpg",
-    "genre_ids": [
-      80,
-      28,
-      53,
-      18
-    ],
-    "year": "1976",
-    "release_date": "1976-12-16",
-    "rating": 6.736,
-    "original_language": "en",
-    "channelName": "Movie Central",
-    "addedAt": "2026-11-20",
-    "id": 2802
-  },
-  {
-    "ytId": "COI4uUbXcEg",
-    "tmdbId": 1255020,
-    "title": "Cruel War",
-    "poster_path": "/AiB6C4ykGUKGFYZqceQo3fK9tHt.jpg",
-    "genre_ids": [
-      28,
-      80
-    ],
-    "year": "2024",
-    "release_date": "2024-03-06",
-    "rating": 7,
-    "original_language": "zh",
-    "channelName": "The Midnight Screening",
-    "addedAt": "2026-11-20",
-    "id": 2801
-  },
-  {
-    "ytId": "gFf6UI0ATMI",
-    "tmdbId": 281897,
-    "title": "Anomalies 2: Kill a Prophet",
-    "poster_path": "/hdTpGaHjcKTvHlESdBskQjvBmE0.jpg",
-    "genre_ids": [
-      27
-    ],
-    "year": "2023",
-    "release_date": "2023-11-03",
-    "rating": null,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-20",
-    "id": 2800
-  },
-  {
-    "ytId": "QzMublABP84",
-    "tmdbId": 38914,
-    "title": "Here Comes Mr. Jordan",
-    "poster_path": "/k6gmIV3hTSCG2JBh2zPMLogZ5y3.jpg",
-    "genre_ids": [
-      35,
-      14,
-      10749
-    ],
-    "year": "1941",
-    "release_date": "1941-08-07",
-    "rating": 7.004,
-    "original_language": "en",
-    "channelName": "StreamCore",
-    "addedAt": "2026-11-19",
-    "id": 2799
-  },
-  {
-    "ytId": "_bOzKYX70IY",
-    "tmdbId": 10384,
-    "title": "Supernova",
-    "poster_path": "/AmHGUjhgXnOYRYrF2ZYMtzfwxPe.jpg",
-    "genre_ids": [
-      878,
-      27,
-      53
-    ],
-    "year": "2000",
-    "release_date": "2000-01-14",
-    "rating": 5,
-    "original_language": "en",
-    "channelName": "Disaster Zone Movies",
-    "addedAt": "2026-11-19",
-    "id": 2798
-  },
-  {
-    "ytId": "MGoGCcxrfV8",
-    "tmdbId": 1683097,
-    "title": "No Budget Theater Double Feature",
-    "poster_path": "/Af2Xs1587AC31Xru4jl8Qxadhz4.jpg",
-    "genre_ids": [
-      35,
-      27,
-      878
-    ],
-    "year": "",
-    "release_date": null,
-    "rating": null,
-    "original_language": "en",
-    "channelName": "Disaster Zone Movies",
-    "addedAt": "2026-11-19",
-    "id": 2797
-  },
-  {
-    "ytId": "1xKsZj46TYo",
-    "tmdbId": 1512304,
-    "title": "Alien in the Heartland",
-    "poster_path": "/i1FJUkpkieGodBdTkeQKb7PIEZ7.jpg",
-    "genre_ids": [
-      9648,
-      878
-    ],
-    "year": "2026",
-    "release_date": "2026-04-30",
-    "rating": 5,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-19",
-    "id": 2796
-  },
-  {
-    "ytId": "fCXn6Ep7Yx4",
-    "tmdbId": 41118,
-    "title": "Scrooge",
-    "poster_path": "/vqRuJyux0KEr4vojK9ytXIrEU46.jpg",
-    "genre_ids": [
-      18,
-      14,
-      27
-    ],
-    "year": "1935",
-    "release_date": "1935-11-26",
-    "rating": 6.1,
-    "original_language": "en",
-    "channelName": "THE MOVIE ZONE",
-    "addedAt": "2026-11-18",
-    "id": 2795
-  },
-  {
-    "ytId": "NxJ3xkTA4qk",
-    "tmdbId": 993074,
-    "title": "Cartel: The Genesis",
-    "poster_path": "/rcLdLaY3EmFNaIvwZJnP8L5Au8O.jpg",
-    "genre_ids": [
-      28
-    ],
-    "year": "2015",
-    "release_date": "2015-10-10",
-    "rating": null,
-    "original_language": "en",
-    "channelName": "StreamCore",
-    "addedAt": "2026-11-18",
-    "id": 2794
-  },
-  {
-    "ytId": "Mva4LZ78_Yg",
-    "tmdbId": 1230522,
-    "title": "ElemenTory",
-    "poster_path": "/oH7GtcoJ1oGFGq3iGUKCKx3UTZz.jpg",
-    "genre_ids": [
-      53,
-      18
-    ],
-    "year": "2024",
-    "release_date": "2024-02-13",
-    "rating": 6,
-    "original_language": "en",
-    "channelName": "Movie Central",
-    "addedAt": "2026-11-18",
-    "id": 2793
-  },
-  {
-    "ytId": "-uQ5sP5GoZk",
-    "tmdbId": 778919,
-    "title": "Arachnado",
-    "poster_path": "/60liwQuiBQLmtYBuXkWs3CFltiK.jpg",
-    "genre_ids": [
-      27,
-      12,
-      28
-    ],
-    "year": "2020",
-    "release_date": "2020-11-01",
-    "rating": 1,
-    "original_language": "en",
-    "channelName": "Sci-Fi Central",
-    "addedAt": "2026-11-18",
-    "id": 2792
-  },
-  {
-    "ytId": "i_APXLuHwUA",
-    "tmdbId": 575842,
-    "title": "Red Ghost",
-    "poster_path": "/9OFF92pkqDgR5d5yp0JhdjXXwrc.jpg",
-    "genre_ids": [
-      10752,
-      18,
-      36
-    ],
-    "year": "2021",
-    "release_date": "2021-08-30",
-    "rating": 5.935,
-    "original_language": "ru",
-    "channelName": "THE MOVIE ZONE",
-    "addedAt": "2026-11-17",
-    "id": 2791
-  },
-  {
-    "ytId": "apcphTTHfHs",
-    "tmdbId": 68270,
-    "title": "Scarred",
-    "poster_path": "/phtiATGi5DJiOIQcm1JUHl8X6IU.jpg",
-    "genre_ids": [
-      27
-    ],
-    "year": "2005",
-    "release_date": "2005-12-06",
-    "rating": 5.4,
-    "original_language": "en",
-    "channelName": "StreamCore",
-    "addedAt": "2026-11-17",
-    "id": 2790
   }
 ]
