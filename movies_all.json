@@ -1,5 +1,108 @@
 [
   {
+    "ytId": "jdy4KCCrRiU",
+    "tmdbId": 986097,
+    "title": "HIM",
+    "poster_path": "/qPJzcYR2f1O1uynYBCVPPJuOiAH.jpg",
+    "genre_ids": [
+      27,
+      9648,
+      53
+    ],
+    "year": "2025",
+    "release_date": "2025-09-17",
+    "rating": 5.6,
+    "original_language": "en",
+    "channelName": "StreamCore",
+    "addedAt": "2026-12-18",
+    "id": 2966
+  },
+  {
+    "ytId": "8LkW-nSdzUU",
+    "tmdbId": 653752,
+    "title": "Christmas in the Highlands",
+    "poster_path": "/kFsmtaJDzYdZ9HCL6CNXFUpGg0E.jpg",
+    "genre_ids": [
+      10770,
+      10749
+    ],
+    "year": "2019",
+    "release_date": "2019-12-18",
+    "rating": 5.2,
+    "original_language": "en",
+    "channelName": "FilmRise Movies",
+    "addedAt": "2026-12-18",
+    "id": 2965
+  },
+  {
+    "ytId": "SOsMhoJtx84",
+    "tmdbId": 374438,
+    "title": "Christmas Eve",
+    "poster_path": "/Ypds5Mo5bsxqCkyB5rMSQAlRTw.jpg",
+    "genre_ids": [
+      18,
+      10770
+    ],
+    "year": "1986",
+    "release_date": "1986-12-22",
+    "rating": 6.9,
+    "original_language": "en",
+    "channelName": "Movie Central",
+    "addedAt": "2026-12-18",
+    "id": 2964
+  },
+  {
+    "ytId": "_g3DZVav1Dk",
+    "tmdbId": 250724,
+    "title": "Blood Justice",
+    "poster_path": null,
+    "genre_ids": [
+      28,
+      80
+    ],
+    "year": "1995",
+    "release_date": "1995-01-01",
+    "rating": 9,
+    "original_language": "es",
+    "channelName": "Movie Central",
+    "addedAt": "2026-12-18",
+    "id": 2963
+  },
+  {
+    "ytId": "2h-yG3CT--A",
+    "tmdbId": 578122,
+    "title": "The Infinity Project",
+    "poster_path": "/soyPmyA3cKC5DSiLxnSuuExEEYe.jpg",
+    "genre_ids": [
+      28,
+      878,
+      53
+    ],
+    "year": "2018",
+    "release_date": "2018-11-30",
+    "rating": 3.3,
+    "original_language": "en",
+    "channelName": "The Midnight Screening",
+    "addedAt": "2026-12-18",
+    "id": 2962
+  },
+  {
+    "ytId": "9Et5_qC5fTs",
+    "tmdbId": 1485875,
+    "title": "Messenger 666",
+    "poster_path": "/szmEEmvGkQCL6Y385Eylqyl2sA3.jpg",
+    "genre_ids": [
+      878
+    ],
+    "year": "2025",
+    "release_date": "2025-04-29",
+    "rating": null,
+    "original_language": "es",
+    "channelName": "Sci-Fi Central",
+    "addedAt": "2026-12-18",
+    "id": 2961
+  },
+  {
     "ytId": "mLym-6ZskCY",
     "tmdbId": 1404615,
     "title": "Sight Unseen",
